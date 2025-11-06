@@ -1,0 +1,15 @@
+langchain>=0.1.0
+langchain-community>=0.0.20
+langchain-core>=0.1.0
+faiss-cpu>=1.7.4
+rich>=13.7.0
+chromadb>=0.4.22
+ollama>=0.1.6
+gitpython>=3.1.40
+psutil>=5.9.0
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+pygments>=2.17.0
+requests>=2.31.0
+pypdf2>=3.0.0
+spacy>=3.7.0
